@@ -1,0 +1,10 @@
+# Configurazione per P40 VRAM Defrag & KV-Cache Optimizer
+
+# Intervallo di monitoraggio (secondi)
+monitor_interval: 10
+
+# Soglia di utilizzo VRAM (percentuale) sopra la quale si avvia la compattazione
+vram_threshold: 80
+
+# Percorso del file CSV di log della cache KV
+kv_log_path: "./kv_cache_log.csv"
